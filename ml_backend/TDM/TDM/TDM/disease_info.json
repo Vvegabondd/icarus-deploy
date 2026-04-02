@@ -1,0 +1,102 @@
+{
+    "Bronchitis": {
+        "medicines": "Metformin;Amlodipine",
+        "home_remedies": "aloe vera;jeera water",
+        "severity": "chronic"
+    },
+    "Pneumonia": {
+        "medicines": "Amlodipine;Cetirizine",
+        "home_remedies": "aloe vera;steam inhalation",
+        "severity": "chronic"
+    },
+    "Acidity": {
+        "medicines": "Ibuprofen;Paracetamol",
+        "home_remedies": "steam inhalation;turmeric milk",
+        "severity": "severe"
+    },
+    "Diabetes": {
+        "medicines": "Ibuprofen;Cough Syrup",
+        "home_remedies": "hydration;rest",
+        "severity": "moderate"
+    },
+    "Flu": {
+        "medicines": "Loratadine;Metformin",
+        "home_remedies": "honey;aloe vera",
+        "severity": "chronic"
+    },
+    "Allergy": {
+        "medicines": "Loratadine;Metformin",
+        "home_remedies": "honey;hydration",
+        "severity": "mild"
+    },
+    "Hypertension": {
+        "medicines": "Paracetamol;Ibuprofen",
+        "home_remedies": "ginger tea;turmeric milk",
+        "severity": "chronic"
+    },
+    "Diarrhea": {
+        "medicines": "Amlodipine;Paracetamol",
+        "home_remedies": "jeera water;steam inhalation",
+        "severity": "severe"
+    },
+    "Constipation": {
+        "medicines": "ORS;Antibiotics",
+        "home_remedies": "steam inhalation;aloe vera",
+        "severity": "chronic"
+    },
+    "Urinary Infection": {
+        "medicines": "ORS;Cetirizine",
+        "home_remedies": "hydration;honey",
+        "severity": "chronic"
+    },
+    "Anemia": {
+        "medicines": "Ibuprofen;Omeprazole",
+        "home_remedies": "rest;jeera water",
+        "severity": "mild"
+    },
+    "Asthma": {
+        "medicines": "Paracetamol;Omeprazole",
+        "home_remedies": "cold compress;rest",
+        "severity": "chronic"
+    },
+    "Headache": {
+        "medicines": "Omeprazole;Ibuprofen",
+        "home_remedies": "honey;steam inhalation",
+        "severity": "moderate"
+    },
+    "Common Cold": {
+        "medicines": "Loratadine;Paracetamol",
+        "home_remedies": "honey;turmeric milk",
+        "severity": "chronic"
+    },
+    "Skin Cut": {
+        "medicines": "Ibuprofen;Cetirizine",
+        "home_remedies": "turmeric milk;steam inhalation",
+        "severity": "mild"
+    },
+    "Migraine": {
+        "medicines": "Paracetamol;Loratadine",
+        "home_remedies": "hydration;aloe vera",
+        "severity": "severe"
+    },
+    "Food Poisoning": {
+        "medicines": "Cough Syrup;Loratadine",
+        "home_remedies": "ginger tea;jeera water",
+        "severity": "chronic"
+    },
+    "COVID-19": {
+        "medicines": "Cough Syrup;Antibiotics",
+        "home_remedies": "jeera water;aloe vera",
+        "severity": "moderate"
+    },
+    "Fever": {
+        "medicines": "Cough Syrup;Amlodipine",
+        "home_remedies": "ginger tea;hydration",
+        "severity": "mild"
+    },
+    "Burn": {
+        "medicines": "Paracetamol;Cetirizine",
+        "home_remedies": "jeera water;steam inhalation",
+        "severity": "chronic"
+    }
+}
