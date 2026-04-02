@@ -1,0 +1,521 @@
+disease,symptoms,medicines,home_remedies,severity
+Bronchitis,cough;sweating;abdominal pain;fever;vomiting,Cetirizine;Loratadine,honey;hydration,mild
+Pneumonia,constipation;sweating;runny nose;fever;chills,Ibuprofen;Cetirizine,honey;ginger tea,chronic
+Pneumonia,dizziness;fever;vomiting,Amlodipine;Metformin,hydration;honey,moderate
+Acidity,fatigue;shortness of breath;diarrhea;sore throat;itching,Amlodipine;Ibuprofen,aloe vera;honey,chronic
+Diabetes,rash;dizziness;itching;fever,Ibuprofen;Loratadine,ginger tea;hydration,severe
+Acidity,constipation;dizziness;sore throat,Ibuprofen;Cough Syrup,hydration;jeera water,mild
+Flu,dizziness;sore throat;headache;nausea,Loratadine;Metformin,honey;rest,severe
+Bronchitis,fever;runny nose;diarrhea,Metformin;Ibuprofen,aloe vera;honey,chronic
+Allergy,itching;abdominal pain;shortness of breath;nausea;vomiting,Cetirizine;Amlodipine,jeera water;honey,moderate
+Acidity,runny nose;sweating;constipation;fever;sore throat,Antibiotics;Cough Syrup,aloe vera;turmeric milk,mild
+Allergy,nausea;shortness of breath;abdominal pain;cough,Antibiotics;Loratadine,turmeric milk;honey,mild
+Hypertension,itching;runny nose;fatigue;dizziness;pain,Antibiotics;Paracetamol,aloe vera;hydration,mild
+Allergy,dizziness;diarrhea;pain,Cetirizine;Ibuprofen,rest;turmeric milk,mild
+Diarrhea,runny nose;headache;shortness of breath;constipation,Cough Syrup;Amlodipine,ginger tea;cold compress,chronic
+Allergy,abdominal pain;shortness of breath;dizziness;cough;itching,Ibuprofen;Cetirizine,aloe vera;jeera water,moderate
+Constipation,chills;fever;nausea,Metformin;Omeprazole,cold compress;jeera water,moderate
+Urinary Infection,vomiting;dizziness;pain;cough,Ibuprofen;Antibiotics,cold compress;jeera water,severe
+Anemia,weakness;sweating;fatigue;rash;runny nose,Cough Syrup;Metformin,cold compress;honey,chronic
+Acidity,nausea;sweating;shortness of breath;weakness;vomiting,Omeprazole;Amlodipine,hydration;cold compress,severe
+Constipation,cough;diarrhea;sore throat;vomiting,Ibuprofen;Antibiotics,honey;rest,mild
+Asthma,fever;cough;itching;diarrhea,Cetirizine;Paracetamol,honey;hydration,mild
+Headache,rash;shortness of breath;dizziness;abdominal pain,Ibuprofen;Antibiotics,steam inhalation;ginger tea,severe
+Acidity,shortness of breath;nausea;constipation;chills;fever,Cough Syrup;ORS,jeera water;ginger tea,severe
+Hypertension,diarrhea;headache;constipation,Paracetamol;Antibiotics,hydration;honey,mild
+Allergy,fever;chills;sweating;vomiting,Paracetamol;Ibuprofen,ginger tea;hydration,chronic
+Headache,shortness of breath;headache;constipation,Omeprazole;Amlodipine,ginger tea;rest,mild
+Pneumonia,runny nose;itching;fatigue;fever;vomiting,Ibuprofen;Cetirizine,turmeric milk;honey,severe
+Common Cold,pain;vomiting;diarrhea;shortness of breath,Amlodipine;Metformin,ginger tea;cold compress,severe
+Common Cold,abdominal pain;sweating;fever;nausea,Loratadine;Amlodipine,ginger tea;steam inhalation,chronic
+Common Cold,sore throat;sweating;pain,Cough Syrup;Omeprazole,hydration;ginger tea,severe
+Diarrhea,sore throat;pain;vomiting;headache,Paracetamol;Cetirizine,hydration;turmeric milk,chronic
+Skin Cut,shortness of breath;pain;fatigue;runny nose;fever,Cough Syrup;Omeprazole,aloe vera;ginger tea,moderate
+Acidity,pain;sore throat;sweating,Amlodipine;Metformin,ginger tea;turmeric milk,mild
+Constipation,pain;nausea;itching;headache,Cetirizine;Ibuprofen,hydration;rest,moderate
+Flu,pain;shortness of breath;runny nose;sweating;fatigue,Ibuprofen;Paracetamol,hydration;jeera water,severe
+Skin Cut,fever;diarrhea;sore throat;constipation,Amlodipine;Ibuprofen,ginger tea;steam inhalation,severe
+Anemia,diarrhea;abdominal pain;fever;runny nose;headache,Cetirizine;Loratadine,hydration;ginger tea,mild
+Pneumonia,runny nose;abdominal pain;fever;chills;weakness,Cough Syrup;Loratadine,turmeric milk;ginger tea,chronic
+Migraine,fatigue;rash;nausea;runny nose;constipation,Cough Syrup;ORS,rest;ginger tea,mild
+Common Cold,sore throat;fatigue;rash,Metformin;Ibuprofen,hydration;honey,mild
+Bronchitis,diarrhea;dizziness;nausea,ORS;Ibuprofen,rest;hydration,chronic
+Anemia,sweating;rash;fever,ORS;Antibiotics,jeera water;rest,moderate
+Pneumonia,headache;runny nose;nausea;chills;cough,Cough Syrup;ORS,rest;honey,chronic
+Acidity,runny nose;itching;constipation;nausea,Loratadine;Omeprazole,hydration;ginger tea,mild
+Allergy,chills;sore throat;vomiting;diarrhea,Omeprazole;Cetirizine,steam inhalation;rest,severe
+Skin Cut,runny nose;fever;sore throat;headache,Amlodipine;Paracetamol,cold compress;rest,moderate
+Common Cold,rash;cough;constipation;weakness;chills,Cough Syrup;Omeprazole,cold compress;steam inhalation,mild
+Asthma,weakness;cough;shortness of breath;itching,ORS;Cough Syrup,cold compress;ginger tea,severe
+Allergy,sore throat;sweating;vomiting;itching,Cough Syrup;Antibiotics,aloe vera;cold compress,severe
+Asthma,chills;dizziness;vomiting;headache,Cough Syrup;Loratadine,rest;turmeric milk,chronic
+Constipation,headache;shortness of breath;dizziness,Paracetamol;Amlodipine,honey;turmeric milk,severe
+Urinary Infection,cough;constipation;nausea,Cetirizine;ORS,ginger tea;aloe vera,chronic
+Skin Cut,headache;constipation;sore throat;weakness,Metformin;Amlodipine,rest;cold compress,severe
+Asthma,dizziness;abdominal pain;cough;sweating,Amlodipine;ORS,rest;hydration,moderate
+Diabetes,diarrhea;sweating;pain;fever,Amlodipine;Antibiotics,steam inhalation;jeera water,severe
+Pneumonia,weakness;rash;shortness of breath;vomiting,Cetirizine;Omeprazole,steam inhalation;jeera water,moderate
+Common Cold,sweating;sore throat;vomiting;pain;fatigue,Metformin;Cough Syrup,hydration;aloe vera,severe
+Food Poisoning,pain;fever;diarrhea;abdominal pain,Antibiotics;Cough Syrup,rest;turmeric milk,moderate
+Anemia,fatigue;runny nose;headache;weakness;constipation,ORS;Ibuprofen,hydration;turmeric milk,severe
+COVID-19,itching;shortness of breath;weakness;abdominal pain,Cetirizine;Antibiotics,aloe vera;jeera water,mild
+Hypertension,diarrhea;fever;vomiting,Loratadine;Omeprazole,honey;rest,chronic
+Diarrhea,vomiting;nausea;sweating;dizziness,Loratadine;ORS,hydration;ginger tea,chronic
+Fever,diarrhea;itching;cough;constipation;chills,Omeprazole;ORS,ginger tea;hydration,severe
+Urinary Infection,dizziness;itching;fatigue;sweating;weakness,Cetirizine;Paracetamol,steam inhalation;turmeric milk,mild
+Migraine,pain;runny nose;fatigue;nausea,Cough Syrup;Loratadine,steam inhalation;ginger tea,mild
+Fever,nausea;cough;chills;headache;constipation,Ibuprofen;Paracetamol,rest;steam inhalation,chronic
+Anemia,rash;vomiting;nausea,Cough Syrup;Loratadine,turmeric milk;hydration,chronic
+Anemia,rash;sweating;headache;sore throat;fatigue,Cetirizine;Amlodipine,honey;ginger tea,moderate
+Fever,diarrhea;headache;runny nose,Amlodipine;Metformin,hydration;steam inhalation,moderate
+Diarrhea,rash;fatigue;cough,Cough Syrup;Omeprazole,rest;hydration,mild
+Food Poisoning,nausea;sore throat;fatigue,Metformin;Amlodipine,cold compress;ginger tea,mild
+Diarrhea,vomiting;fever;pain,Ibuprofen;Metformin,honey;hydration,mild
+Urinary Infection,cough;sore throat;fatigue;diarrhea;abdominal pain,Ibuprofen;Cetirizine,turmeric milk;rest,moderate
+Diabetes,headache;fever;itching;sweating,Ibuprofen;Loratadine,hydration;steam inhalation,severe
+COVID-19,pain;abdominal pain;dizziness;nausea;sweating,Omeprazole;Ibuprofen,aloe vera;jeera water,moderate
+Burn,fever;constipation;runny nose;sweating,Cetirizine;Cough Syrup,turmeric milk;honey,chronic
+Acidity,diarrhea;headache;fatigue;vomiting;abdominal pain,Cough Syrup;Metformin,steam inhalation;hydration,moderate
+Constipation,chills;shortness of breath;vomiting;rash,Loratadine;Omeprazole,honey;turmeric milk,moderate
+Food Poisoning,diarrhea;rash;dizziness,Ibuprofen;Metformin,aloe vera;honey,chronic
+Diabetes,shortness of breath;fatigue;abdominal pain,Omeprazole;Loratadine,ginger tea;hydration,severe
+Diarrhea,fever;fatigue;vomiting;weakness;runny nose,Omeprazole;Metformin,steam inhalation;aloe vera,chronic
+Burn,itching;abdominal pain;pain,Cough Syrup;Amlodipine,steam inhalation;ginger tea,severe
+Acidity,rash;abdominal pain;vomiting;fever;nausea,Ibuprofen;Paracetamol,jeera water;aloe vera,chronic
+COVID-19,dizziness;headache;fever;vomiting;constipation,Paracetamol;ORS,hydration;rest,severe
+Headache,chills;nausea;vomiting;headache,Amlodipine;Cough Syrup,cold compress;jeera water,chronic
+Allergy,itching;headache;chills;runny nose;pain,Omeprazole;Cough Syrup,steam inhalation;hydration,chronic
+Skin Cut,headache;runny nose;abdominal pain,Ibuprofen;Cough Syrup,steam inhalation;aloe vera,chronic
+Allergy,cough;sweating;diarrhea;runny nose;itching,Omeprazole;Paracetamol,aloe vera;jeera water,moderate
+Diabetes,cough;itching;shortness of breath;diarrhea,Ibuprofen;Omeprazole,hydration;jeera water,chronic
+Common Cold,fever;shortness of breath;chills,Cough Syrup;Loratadine,turmeric milk;jeera water,severe
+Urinary Infection,headache;chills;cough,Cetirizine;Paracetamol,aloe vera;ginger tea,mild
+Fever,sweating;sore throat;vomiting;dizziness,Antibiotics;Metformin,steam inhalation;honey,severe
+Diabetes,diarrhea;fever;constipation,Amlodipine;Paracetamol,steam inhalation;cold compress,moderate
+Allergy,sweating;abdominal pain;shortness of breath;cough,Antibiotics;Cough Syrup,jeera water;honey,moderate
+Diarrhea,chills;shortness of breath;sore throat;weakness,Omeprazole;Cough Syrup,honey;aloe vera,moderate
+Flu,rash;shortness of breath;chills,Omeprazole;Loratadine,rest;steam inhalation,moderate
+Food Poisoning,runny nose;pain;chills,Ibuprofen;Loratadine,ginger tea;aloe vera,moderate
+Bronchitis,abdominal pain;shortness of breath;chills;weakness;diarrhea,Omeprazole;Metformin,hydration;jeera water,mild
+Food Poisoning,rash;vomiting;shortness of breath;headache;constipation,Amlodipine;Cetirizine,cold compress;rest,chronic
+Flu,weakness;pain;vomiting;fever,ORS;Amlodipine,rest;ginger tea,severe
+Bronchitis,sore throat;dizziness;chills;vomiting,Metformin;Omeprazole,aloe vera;honey,severe
+Migraine,headache;itching;rash,Paracetamol;Metformin,steam inhalation;ginger tea,chronic
+Bronchitis,diarrhea;rash;sweating;runny nose,Ibuprofen;Amlodipine,ginger tea;rest,moderate
+Hypertension,runny nose;diarrhea;shortness of breath;sweating,Amlodipine;ORS,jeera water;steam inhalation,moderate
+Acidity,sweating;cough;sore throat,Paracetamol;Omeprazole,rest;jeera water,severe
+Burn,vomiting;cough;rash;dizziness;itching,Cough Syrup;Cetirizine,honey;steam inhalation,chronic
+Anemia,fatigue;runny nose;cough;vomiting,Omeprazole;Amlodipine,rest;aloe vera,moderate
+COVID-19,dizziness;sweating;cough;diarrhea;headache,Metformin;Amlodipine,ginger tea;honey,mild
+Anemia,dizziness;chills;constipation,Loratadine;ORS,turmeric milk;ginger tea,mild
+Diabetes,pain;vomiting;rash,Antibiotics;ORS,ginger tea;hydration,chronic
+COVID-19,itching;shortness of breath;cough;chills;abdominal pain,Cough Syrup;Antibiotics,ginger tea;cold compress,moderate
+Constipation,fatigue;abdominal pain;dizziness;pain;constipation,Ibuprofen;ORS,steam inhalation;aloe vera,moderate
+Pneumonia,itching;cough;chills;shortness of breath,Paracetamol;Loratadine,aloe vera;honey,mild
+Acidity,shortness of breath;rash;chills;nausea,Cetirizine;ORS,steam inhalation;honey,severe
+Asthma,vomiting;dizziness;sore throat;fatigue;rash,Ibuprofen;Cetirizine,honey;rest,moderate
+Anemia,shortness of breath;constipation;headache;itching;runny nose,Loratadine;Ibuprofen,jeera water;aloe vera,mild
+Bronchitis,abdominal pain;cough;diarrhea;nausea,Loratadine;Amlodipine,honey;turmeric milk,mild
+Acidity,fever;sweating;chills;fatigue;rash,Antibiotics;Paracetamol,turmeric milk;jeera water,severe
+Pneumonia,shortness of breath;chills;cough;constipation,Cough Syrup;Paracetamol,steam inhalation;ginger tea,mild
+Urinary Infection,dizziness;nausea;pain;abdominal pain;headache,Loratadine;Ibuprofen,rest;hydration,mild
+Asthma,headache;sweating;pain;vomiting;rash,Antibiotics;Loratadine,turmeric milk;hydration,moderate
+Food Poisoning,shortness of breath;headache;abdominal pain;dizziness,Omeprazole;Cough Syrup,cold compress;turmeric milk,mild
+Skin Cut,shortness of breath;cough;runny nose;nausea,Amlodipine;Loratadine,steam inhalation;ginger tea,chronic
+Headache,dizziness;nausea;vomiting;headache;pain,Metformin;Ibuprofen,hydration;turmeric milk,chronic
+Burn,runny nose;constipation;itching;pain;nausea,Metformin;Antibiotics,steam inhalation;turmeric milk,mild
+Headache,rash;constipation;headache,Amlodipine;Cough Syrup,aloe vera;jeera water,moderate
+Urinary Infection,abdominal pain;sore throat;shortness of breath;constipation;itching,Cough Syrup;Paracetamol,cold compress;jeera water,mild
+Migraine,abdominal pain;rash;sweating;cough,ORS;Ibuprofen,honey;jeera water,mild
+Common Cold,diarrhea;itching;constipation;nausea,Ibuprofen;Antibiotics,ginger tea;steam inhalation,moderate
+Common Cold,rash;vomiting;pain;fatigue;diarrhea,Paracetamol;Amlodipine,turmeric milk;ginger tea,severe
+Diarrhea,itching;nausea;shortness of breath;chills;runny nose,Cough Syrup;Ibuprofen,jeera water;steam inhalation,severe
+Hypertension,itching;diarrhea;shortness of breath;vomiting,ORS;Loratadine,cold compress;jeera water,mild
+Headache,chills;runny nose;pain;fatigue;abdominal pain,Loratadine;Amlodipine,hydration;rest,severe
+Diabetes,diarrhea;fatigue;pain;vomiting;weakness,Antibiotics;Metformin,steam inhalation;aloe vera,mild
+Migraine,pain;headache;cough,Amlodipine;Antibiotics,ginger tea;turmeric milk,moderate
+Acidity,sweating;fever;diarrhea;cough;constipation,Loratadine;Amlodipine,aloe vera;ginger tea,mild
+Anemia,weakness;sore throat;rash;shortness of breath;headache,Amlodipine;Antibiotics,jeera water;ginger tea,mild
+Anemia,fever;pain;chills;rash;sweating,Omeprazole;Cough Syrup,steam inhalation;cold compress,severe
+Hypertension,itching;sweating;diarrhea,Metformin;Antibiotics,ginger tea;steam inhalation,moderate
+Migraine,diarrhea;pain;cough;fever,Loratadine;Omeprazole,steam inhalation;turmeric milk,severe
+Migraine,rash;fever;weakness;runny nose,Antibiotics;Omeprazole,jeera water;cold compress,mild
+Asthma,rash;cough;shortness of breath;runny nose;weakness,Loratadine;Paracetamol,jeera water;steam inhalation,moderate
+Fever,vomiting;pain;abdominal pain;itching;chills,Antibiotics;Cough Syrup,cold compress;aloe vera,mild
+Flu,vomiting;nausea;runny nose;itching;sweating,Loratadine;Omeprazole,turmeric milk;jeera water,mild
+Headache,chills;dizziness;sore throat;fatigue,Cough Syrup;Metformin,aloe vera;steam inhalation,chronic
+Diarrhea,rash;nausea;chills;runny nose,Cough Syrup;Amlodipine,steam inhalation;jeera water,chronic
+Asthma,vomiting;constipation;sore throat;cough,Metformin;Omeprazole,honey;turmeric milk,severe
+Anemia,sweating;itching;abdominal pain,Paracetamol;Omeprazole,steam inhalation;hydration,chronic
+Burn,dizziness;vomiting;constipation;diarrhea,Antibiotics;Loratadine,honey;steam inhalation,severe
+Flu,itching;sore throat;nausea,Ibuprofen;Metformin,steam inhalation;turmeric milk,mild
+Flu,pain;cough;headache,Amlodipine;Omeprazole,ginger tea;jeera water,chronic
+Bronchitis,nausea;sweating;cough;chills;weakness,Cough Syrup;Ibuprofen,jeera water;turmeric milk,moderate
+Acidity,shortness of breath;chills;cough;nausea,Amlodipine;Paracetamol,cold compress;rest,mild
+Flu,vomiting;shortness of breath;rash,Amlodipine;Cetirizine,cold compress;turmeric milk,chronic
+Constipation,rash;fatigue;cough;nausea;pain,Amlodipine;ORS,turmeric milk;hydration,severe
+Common Cold,vomiting;nausea;itching;chills,Metformin;Loratadine,steam inhalation;rest,moderate
+Burn,cough;nausea;headache;fever,ORS;Cetirizine,ginger tea;steam inhalation,chronic
+Food Poisoning,fever;constipation;rash,Cetirizine;ORS,steam inhalation;cold compress,mild
+Constipation,headache;chills;nausea,Antibiotics;Ibuprofen,jeera water;hydration,moderate
+Common Cold,headache;constipation;fatigue;fever,Amlodipine;ORS,turmeric milk;jeera water,moderate
+Allergy,runny nose;fatigue;dizziness;headache;vomiting,Amlodipine;Cetirizine,aloe vera;honey,severe
+Pneumonia,fatigue;headache;cough;sore throat,Loratadine;Metformin,cold compress;aloe vera,moderate
+Allergy,constipation;rash;shortness of breath;abdominal pain;diarrhea,Paracetamol;Cetirizine,cold compress;turmeric milk,chronic
+Allergy,headache;weakness;pain;itching;fatigue,Paracetamol;Loratadine,aloe vera;steam inhalation,chronic
+Skin Cut,headache;sweating;nausea,Metformin;Antibiotics,honey;aloe vera,severe
+Pneumonia,itching;diarrhea;fever,Paracetamol;Omeprazole,ginger tea;cold compress,chronic
+Acidity,fatigue;vomiting;sweating;weakness;sore throat,Loratadine;Paracetamol,honey;cold compress,severe
+COVID-19,weakness;runny nose;headache,Antibiotics;Cetirizine,hydration;turmeric milk,mild
+Diabetes,runny nose;cough;shortness of breath,Antibiotics;Cough Syrup,steam inhalation;cold compress,mild
+Burn,diarrhea;abdominal pain;fatigue;sore throat;weakness,Cough Syrup;Ibuprofen,honey;steam inhalation,mild
+Flu,diarrhea;fever;cough,ORS;Omeprazole,aloe vera;steam inhalation,severe
+Common Cold,constipation;cough;weakness;sore throat;runny nose,Paracetamol;Metformin,jeera water;steam inhalation,moderate
+Skin Cut,headache;nausea;rash,ORS;Loratadine,jeera water;cold compress,chronic
+Hypertension,shortness of breath;abdominal pain;runny nose,Cough Syrup;Paracetamol,steam inhalation;cold compress,severe
+Common Cold,pain;sore throat;runny nose;diarrhea,Cetirizine;Loratadine,aloe vera;cold compress,chronic
+Constipation,headache;cough;pain;fever;rash,Metformin;Cetirizine,rest;honey,severe
+Diabetes,rash;abdominal pain;runny nose;sweating;dizziness,Loratadine;Omeprazole,rest;aloe vera,mild
+Constipation,dizziness;chills;fever,ORS;Loratadine,jeera water;steam inhalation,severe
+Diarrhea,chills;diarrhea;sore throat;weakness,Omeprazole;Antibiotics,honey;jeera water,chronic
+Diarrhea,abdominal pain;dizziness;nausea;constipation;pain,Cough Syrup;Omeprazole,turmeric milk;cold compress,severe
+Migraine,vomiting;chills;cough;headache;shortness of breath,Antibiotics;Cetirizine,turmeric milk;steam inhalation,mild
+Headache,weakness;rash;runny nose,Metformin;Cough Syrup,honey;aloe vera,mild
+Asthma,constipation;dizziness;abdominal pain,Antibiotics;Omeprazole,cold compress;rest,chronic
+Burn,rash;dizziness;sore throat,Paracetamol;Antibiotics,honey;steam inhalation,severe
+Migraine,headache;chills;sore throat;cough,Ibuprofen;Paracetamol,steam inhalation;cold compress,moderate
+Allergy,fatigue;runny nose;constipation;fever;sore throat,ORS;Cough Syrup,cold compress;honey,chronic
+Constipation,sore throat;shortness of breath;runny nose;fever,Ibuprofen;Cough Syrup,honey;hydration,severe
+COVID-19,fatigue;vomiting;cough,Omeprazole;Metformin,aloe vera;honey,chronic
+COVID-19,vomiting;fatigue;runny nose,Omeprazole;Loratadine,cold compress;turmeric milk,moderate
+Urinary Infection,fatigue;weakness;vomiting;sweating;sore throat,Loratadine;Metformin,jeera water;steam inhalation,chronic
+Food Poisoning,fatigue;itching;constipation;sore throat;abdominal pain,Amlodipine;ORS,ginger tea;jeera water,severe
+Constipation,cough;constipation;dizziness;runny nose;rash,Amlodipine;Omeprazole,hydration;aloe vera,mild
+COVID-19,rash;shortness of breath;dizziness,Amlodipine;Ibuprofen,hydration;aloe vera,severe
+Common Cold,itching;shortness of breath;pain;sore throat;fever,Loratadine;Cough Syrup,turmeric milk;honey,chronic
+Flu,fatigue;vomiting;cough;constipation,Omeprazole;Cough Syrup,rest;turmeric milk,severe
+Skin Cut,constipation;fever;cough;vomiting,Cetirizine;ORS,hydration;rest,mild
+Acidity,runny nose;itching;headache;pain;sore throat,Paracetamol;Loratadine,hydration;cold compress,mild
+Hypertension,vomiting;sweating;nausea,Omeprazole;Paracetamol,rest;jeera water,severe
+Urinary Infection,itching;cough;dizziness,Amlodipine;Cough Syrup,rest;jeera water,moderate
+Pneumonia,sore throat;dizziness;weakness,Cough Syrup;Metformin,steam inhalation;ginger tea,severe
+Acidity,abdominal pain;constipation;pain,Ibuprofen;Omeprazole,turmeric milk;rest,mild
+Fever,shortness of breath;vomiting;fever,ORS;Ibuprofen,hydration;turmeric milk,moderate
+Constipation,chills;sore throat;pain,Loratadine;Cetirizine,cold compress;jeera water,mild
+Food Poisoning,dizziness;weakness;sore throat,Amlodipine;Cetirizine,aloe vera;turmeric milk,severe
+COVID-19,weakness;headache;vomiting,Ibuprofen;Paracetamol,turmeric milk;honey,moderate
+Pneumonia,chills;fever;constipation;dizziness,Amlodipine;Ibuprofen,aloe vera;cold compress,severe
+Headache,chills;nausea;headache,Cough Syrup;Antibiotics,honey;steam inhalation,severe
+Bronchitis,sore throat;rash;itching;nausea;fatigue,Metformin;Cetirizine,ginger tea;aloe vera,severe
+Burn,sore throat;diarrhea;nausea;rash;pain,Antibiotics;Omeprazole,aloe vera;jeera water,severe
+Allergy,diarrhea;nausea;itching;chills;weakness,Metformin;Omeprazole,ginger tea;turmeric milk,mild
+Pneumonia,dizziness;weakness;itching;abdominal pain,Omeprazole;ORS,aloe vera;cold compress,moderate
+Diabetes,nausea;sweating;cough;chills;runny nose,Loratadine;Omeprazole,cold compress;aloe vera,mild
+Constipation,vomiting;weakness;sweating;shortness of breath;constipation,Ibuprofen;Amlodipine,ginger tea;cold compress,chronic
+Diarrhea,nausea;runny nose;chills,Loratadine;Paracetamol,ginger tea;cold compress,mild
+Common Cold,cough;weakness;dizziness;nausea,ORS;Amlodipine,steam inhalation;aloe vera,mild
+Skin Cut,weakness;dizziness;cough,Metformin;Omeprazole,honey;cold compress,moderate
+Asthma,itching;rash;nausea;dizziness,Metformin;Omeprazole,aloe vera;rest,mild
+Food Poisoning,diarrhea;rash;cough,Cough Syrup;Omeprazole,turmeric milk;honey,chronic
+Anemia,chills;sweating;cough,Cough Syrup;Loratadine,cold compress;honey,moderate
+Asthma,fatigue;nausea;weakness;fever;shortness of breath,Cough Syrup;Ibuprofen,rest;steam inhalation,severe
+Diarrhea,diarrhea;rash;dizziness,Loratadine;Antibiotics,aloe vera;steam inhalation,severe
+Hypertension,sweating;chills;sore throat;weakness,Antibiotics;Cetirizine,turmeric milk;rest,chronic
+Diabetes,rash;dizziness;abdominal pain;runny nose;sweating,Cetirizine;ORS,honey;steam inhalation,severe
+Migraine,fatigue;sore throat;rash,Loratadine;Paracetamol,hydration;honey,chronic
+Bronchitis,fever;constipation;itching,Ibuprofen;Amlodipine,aloe vera;hydration,severe
+Food Poisoning,weakness;sore throat;cough,Antibiotics;Cough Syrup,cold compress;hydration,chronic
+Migraine,abdominal pain;constipation;fatigue;pain,Ibuprofen;Omeprazole,ginger tea;steam inhalation,moderate
+Skin Cut,fatigue;abdominal pain;dizziness;sweating,Loratadine;Omeprazole,turmeric milk;cold compress,mild
+Migraine,sweating;diarrhea;fatigue;chills;nausea,Metformin;ORS,jeera water;honey,mild
+Skin Cut,diarrhea;dizziness;cough;runny nose;rash,Omeprazole;Loratadine,turmeric milk;aloe vera,chronic
+Bronchitis,weakness;sweating;dizziness;rash;nausea,Cough Syrup;Cetirizine,jeera water;rest,severe
+Asthma,nausea;itching;shortness of breath;pain;rash,Ibuprofen;Cough Syrup,cold compress;jeera water,mild
+Flu,fever;sore throat;fatigue;sweating;abdominal pain,Amlodipine;Antibiotics,hydration;cold compress,mild
+Fever,vomiting;rash;sweating,Ibuprofen;ORS,steam inhalation;rest,moderate
+Bronchitis,nausea;cough;weakness;abdominal pain;vomiting,Amlodipine;Omeprazole,turmeric milk;honey,mild
+Hypertension,pain;fatigue;itching;abdominal pain;runny nose,Antibiotics;Amlodipine,hydration;turmeric milk,chronic
+Urinary Infection,abdominal pain;constipation;pain;headache;fever,Omeprazole;Loratadine,aloe vera;turmeric milk,chronic
+Acidity,nausea;pain;vomiting;shortness of breath;chills,ORS;Antibiotics,turmeric milk;hydration,severe
+Constipation,rash;vomiting;abdominal pain;diarrhea,Loratadine;Cough Syrup,turmeric milk;steam inhalation,moderate
+Diarrhea,weakness;fatigue;diarrhea,Paracetamol;Amlodipine,ginger tea;turmeric milk,chronic
+Burn,chills;diarrhea;vomiting;fever,Antibiotics;Omeprazole,ginger tea;steam inhalation,chronic
+Burn,constipation;rash;nausea,Omeprazole;Loratadine,turmeric milk;jeera water,moderate
+Diarrhea,constipation;chills;pain;runny nose;cough,Cough Syrup;ORS,rest;ginger tea,moderate
+Fever,weakness;pain;constipation,Antibiotics;Loratadine,honey;hydration,severe
+Bronchitis,weakness;vomiting;cough;rash,Paracetamol;Cetirizine,turmeric milk;cold compress,chronic
+Headache,vomiting;diarrhea;shortness of breath;fatigue;abdominal pain,ORS;Cetirizine,ginger tea;turmeric milk,mild
+Common Cold,itching;runny nose;diarrhea,Antibiotics;Paracetamol,steam inhalation;jeera water,moderate
+Common Cold,fever;chills;fatigue,Omeprazole;ORS,turmeric milk;cold compress,moderate
+Allergy,itching;abdominal pain;diarrhea,Paracetamol;ORS,aloe vera;turmeric milk,mild
+Skin Cut,abdominal pain;constipation;dizziness,Paracetamol;Cetirizine,rest;jeera water,mild
+Food Poisoning,runny nose;chills;itching,Metformin;Loratadine,jeera water;ginger tea,severe
+Flu,rash;pain;sore throat;vomiting;shortness of breath,Metformin;Amlodipine,ginger tea;rest,mild
+Food Poisoning,rash;cough;fatigue;constipation;diarrhea,Paracetamol;Omeprazole,steam inhalation;turmeric milk,chronic
+Asthma,sore throat;nausea;pain,Antibiotics;Cetirizine,hydration;ginger tea,severe
+Asthma,cough;vomiting;sore throat;abdominal pain;constipation,Amlodipine;Metformin,turmeric milk;steam inhalation,mild
+Flu,pain;shortness of breath;fever;abdominal pain;vomiting,Metformin;Loratadine,aloe vera;steam inhalation,severe
+Diarrhea,weakness;runny nose;abdominal pain,Omeprazole;Paracetamol,hydration;cold compress,severe
+Asthma,sore throat;rash;fever;dizziness,Cetirizine;Loratadine,ginger tea;cold compress,chronic
+Diabetes,vomiting;rash;pain,Antibiotics;Ibuprofen,aloe vera;honey,severe
+Urinary Infection,chills;vomiting;rash;weakness,Paracetamol;Cough Syrup,turmeric milk;rest,severe
+Acidity,cough;fatigue;shortness of breath;abdominal pain,Antibiotics;ORS,steam inhalation;hydration,mild
+Hypertension,chills;rash;shortness of breath;abdominal pain;sore throat,Loratadine;Amlodipine,steam inhalation;cold compress,chronic
+Acidity,chills;shortness of breath;runny nose;vomiting,Omeprazole;Loratadine,aloe vera;honey,severe
+Burn,sweating;cough;chills;dizziness,ORS;Ibuprofen,jeera water;honey,moderate
+Pneumonia,nausea;cough;sore throat,Omeprazole;Antibiotics,rest;aloe vera,severe
+Pneumonia,cough;fever;shortness of breath,Loratadine;Ibuprofen,ginger tea;rest,mild
+Hypertension,fever;chills;itching,Omeprazole;Paracetamol,rest;hydration,severe
+Constipation,fever;headache;dizziness,Ibuprofen;Cetirizine,turmeric milk;jeera water,moderate
+Asthma,diarrhea;headache;abdominal pain;fever;itching,Amlodipine;Omeprazole,cold compress;jeera water,chronic
+Constipation,sore throat;weakness;cough;dizziness;rash,Metformin;Cetirizine,honey;jeera water,moderate
+Food Poisoning,constipation;sweating;itching;pain;nausea,ORS;Omeprazole,hydration;turmeric milk,chronic
+Flu,dizziness;constipation;vomiting;fever,Ibuprofen;ORS,aloe vera;jeera water,severe
+Food Poisoning,vomiting;cough;shortness of breath,Ibuprofen;Cetirizine,steam inhalation;hydration,chronic
+Hypertension,vomiting;constipation;shortness of breath,Amlodipine;Cetirizine,rest;turmeric milk,chronic
+Migraine,cough;rash;shortness of breath,ORS;Antibiotics,honey;steam inhalation,severe
+Asthma,runny nose;headache;abdominal pain;rash;sweating,Amlodipine;Antibiotics,steam inhalation;rest,severe
+Constipation,headache;weakness;vomiting,Omeprazole;Loratadine,hydration;steam inhalation,chronic
+Bronchitis,cough;constipation;dizziness;diarrhea;itching,Antibiotics;ORS,turmeric milk;honey,chronic
+Diarrhea,fever;diarrhea;pain,ORS;Cough Syrup,rest;aloe vera,moderate
+Migraine,diarrhea;cough;sore throat,Antibiotics;Cough Syrup,rest;hydration,mild
+Hypertension,headache;nausea;itching,Omeprazole;ORS,rest;cold compress,moderate
+Anemia,runny nose;fatigue;chills;headache,Amlodipine;Cetirizine,hydration;steam inhalation,chronic
+Allergy,chills;nausea;fever,Cough Syrup;Amlodipine,cold compress;aloe vera,mild
+COVID-19,headache;abdominal pain;cough;fatigue,Amlodipine;Cetirizine,honey;cold compress,chronic
+Common Cold,runny nose;diarrhea;weakness;itching;constipation,Metformin;Omeprazole,steam inhalation;hydration,moderate
+Bronchitis,shortness of breath;vomiting;fever,Antibiotics;Loratadine,aloe vera;cold compress,chronic
+Food Poisoning,shortness of breath;sore throat;headache;vomiting,Loratadine;Ibuprofen,hydration;ginger tea,chronic
+COVID-19,fever;chills;nausea,Amlodipine;Paracetamol,honey;ginger tea,mild
+Asthma,dizziness;diarrhea;headache;vomiting;sore throat,Metformin;Cetirizine,aloe vera;ginger tea,mild
+Diarrhea,headache;abdominal pain;sweating;constipation,Cetirizine;Loratadine,cold compress;aloe vera,mild
+Skin Cut,headache;vomiting;dizziness;pain;nausea,Cough Syrup;ORS,rest;hydration,mild
+Skin Cut,pain;fatigue;abdominal pain;chills,Paracetamol;Ibuprofen,honey;ginger tea,severe
+Pneumonia,runny nose;itching;pain,Cough Syrup;ORS,steam inhalation;cold compress,chronic
+Asthma,dizziness;itching;constipation;sore throat,ORS;Loratadine,steam inhalation;honey,chronic
+Asthma,weakness;sore throat;sweating;constipation,Antibiotics;Cetirizine,ginger tea;turmeric milk,moderate
+Acidity,sore throat;itching;rash;headache;abdominal pain,Metformin;Cough Syrup,aloe vera;ginger tea,severe
+Bronchitis,diarrhea;sweating;runny nose;chills,Loratadine;Paracetamol,steam inhalation;cold compress,mild
+Diabetes,shortness of breath;cough;pain;fatigue,Metformin;Ibuprofen,turmeric milk;aloe vera,mild
+Common Cold,cough;headache;vomiting,Cough Syrup;Loratadine,cold compress;hydration,moderate
+Fever,vomiting;nausea;constipation,Cetirizine;Omeprazole,cold compress;aloe vera,moderate
+Skin Cut,headache;cough;sore throat;dizziness,Omeprazole;Cough Syrup,steam inhalation;cold compress,chronic
+Skin Cut,fatigue;constipation;shortness of breath;runny nose,Amlodipine;Antibiotics,aloe vera;honey,mild
+Diarrhea,rash;constipation;sore throat,Cetirizine;Loratadine,turmeric milk;ginger tea,moderate
+Allergy,fatigue;dizziness;constipation;cough,Antibiotics;Cetirizine,ginger tea;aloe vera,chronic
+Urinary Infection,vomiting;diarrhea;pain;shortness of breath;rash,Amlodipine;Omeprazole,rest;ginger tea,mild
+COVID-19,diarrhea;sweating;chills,Cetirizine;Cough Syrup,aloe vera;hydration,severe
+Asthma,abdominal pain;vomiting;weakness,ORS;Loratadine,turmeric milk;ginger tea,severe
+Pneumonia,runny nose;headache;abdominal pain;shortness of breath;dizziness,Antibiotics;Ibuprofen,turmeric milk;honey,moderate
+Asthma,sweating;weakness;chills;dizziness;constipation,Paracetamol;Loratadine,honey;hydration,chronic
+Pneumonia,constipation;fatigue;abdominal pain;fever;pain,Paracetamol;Cetirizine,aloe vera;honey,moderate
+Pneumonia,dizziness;fatigue;pain;weakness;cough,Omeprazole;Cough Syrup,honey;steam inhalation,severe
+Asthma,shortness of breath;vomiting;fever;sore throat;cough,Paracetamol;Loratadine,rest;ginger tea,chronic
+Allergy,cough;fatigue;diarrhea;rash,Loratadine;Ibuprofen,hydration;aloe vera,mild
+Burn,abdominal pain;fatigue;constipation,Metformin;Paracetamol,turmeric milk;aloe vera,chronic
+Diabetes,shortness of breath;itching;diarrhea;rash,Cetirizine;Cough Syrup,rest;ginger tea,severe
+Fever,sweating;pain;constipation,Paracetamol;Antibiotics,steam inhalation;ginger tea,severe
+Burn,weakness;dizziness;nausea;rash,Amlodipine;Omeprazole,hydration;aloe vera,chronic
+Constipation,abdominal pain;dizziness;sore throat,Paracetamol;Cetirizine,cold compress;steam inhalation,moderate
+Diarrhea,diarrhea;nausea;chills,Paracetamol;Ibuprofen,jeera water;hydration,mild
+Headache,chills;shortness of breath;abdominal pain;sore throat,Ibuprofen;Cetirizine,honey;steam inhalation,mild
+Diarrhea,vomiting;fever;sweating;sore throat,Amlodipine;Metformin,hydration;turmeric milk,severe
+Bronchitis,diarrhea;constipation;nausea;shortness of breath,Loratadine;Cough Syrup,ginger tea;honey,chronic
+Pneumonia,shortness of breath;itching;weakness;sore throat;dizziness,Cetirizine;Omeprazole,hydration;rest,moderate
+Urinary Infection,headache;dizziness;shortness of breath;constipation;weakness,Loratadine;ORS,jeera water;turmeric milk,mild
+Fever,fatigue;runny nose;sore throat,Paracetamol;Ibuprofen,rest;aloe vera,severe
+Food Poisoning,fever;dizziness;constipation,Omeprazole;Cetirizine,aloe vera;turmeric milk,severe
+Migraine,constipation;pain;diarrhea;vomiting,Cetirizine;Cough Syrup,aloe vera;cold compress,moderate
+Diarrhea,nausea;runny nose;sore throat;fatigue;chills,Ibuprofen;Cough Syrup,cold compress;aloe vera,severe
+Bronchitis,vomiting;pain;chills,Cough Syrup;ORS,honey;ginger tea,mild
+Hypertension,weakness;cough;pain;chills,Antibiotics;Metformin,honey;jeera water,mild
+Flu,dizziness;diarrhea;cough;headache;chills,Paracetamol;Omeprazole,rest;turmeric milk,mild
+Common Cold,constipation;fever;rash,Metformin;Antibiotics,jeera water;ginger tea,chronic
+Food Poisoning,sore throat;chills;runny nose;pain;rash,Amlodipine;Metformin,rest;cold compress,severe
+Diabetes,abdominal pain;vomiting;sweating,Ibuprofen;Cetirizine,ginger tea;rest,chronic
+Diarrhea,itching;nausea;sweating;constipation;weakness,Amlodipine;Loratadine,hydration;turmeric milk,chronic
+Fever,abdominal pain;nausea;shortness of breath;fever;vomiting,Ibuprofen;Antibiotics,hydration;honey,severe
+Skin Cut,nausea;diarrhea;fatigue;constipation;fever,Cetirizine;ORS,turmeric milk;steam inhalation,chronic
+Urinary Infection,itching;nausea;headache;vomiting;sweating,Cetirizine;Paracetamol,aloe vera;cold compress,chronic
+Asthma,weakness;fatigue;fever;headache;itching,Paracetamol;Metformin,turmeric milk;honey,mild
+Asthma,shortness of breath;sore throat;sweating;vomiting,Antibiotics;Loratadine,cold compress;honey,mild
+Migraine,itching;pain;nausea,Omeprazole;Paracetamol,hydration;cold compress,severe
+Burn,fever;pain;chills;cough,Cough Syrup;Antibiotics,honey;ginger tea,mild
+Acidity,pain;dizziness;rash,Antibiotics;Cetirizine,steam inhalation;rest,chronic
+Asthma,dizziness;fatigue;sore throat,Loratadine;Metformin,honey;rest,mild
+Skin Cut,headache;diarrhea;cough;fatigue;dizziness,Omeprazole;Antibiotics,cold compress;steam inhalation,chronic
+COVID-19,vomiting;sweating;rash,ORS;Ibuprofen,aloe vera;rest,severe
+Diarrhea,itching;sore throat;dizziness;chills;fatigue,Metformin;Cough Syrup,rest;aloe vera,moderate
+Burn,runny nose;sore throat;fatigue,Ibuprofen;Loratadine,jeera water;turmeric milk,mild
+Flu,constipation;runny nose;fever;chills,Paracetamol;Omeprazole,rest;steam inhalation,severe
+Burn,fatigue;fever;constipation;vomiting;headache,Metformin;ORS,cold compress;honey,mild
+Bronchitis,sweating;runny nose;vomiting,Amlodipine;Paracetamol,rest;jeera water,severe
+Pneumonia,dizziness;sore throat;chills,Antibiotics;Cough Syrup,honey;ginger tea,chronic
+Diarrhea,dizziness;itching;runny nose,Loratadine;Metformin,steam inhalation;ginger tea,chronic
+Burn,dizziness;abdominal pain;vomiting;pain,Omeprazole;Antibiotics,hydration;honey,chronic
+Migraine,nausea;weakness;vomiting;shortness of breath,Amlodipine;Ibuprofen,steam inhalation;cold compress,severe
+Hypertension,weakness;chills;rash;constipation;dizziness,Metformin;Antibiotics,aloe vera;cold compress,severe
+Urinary Infection,fever;pain;diarrhea;shortness of breath,Metformin;Omeprazole,honey;steam inhalation,mild
+Skin Cut,sore throat;vomiting;runny nose,Antibiotics;Paracetamol,jeera water;ginger tea,mild
+Headache,vomiting;weakness;constipation;abdominal pain;sweating,Omeprazole;Paracetamol,honey;jeera water,moderate
+Anemia,vomiting;constipation;rash;shortness of breath;nausea,Paracetamol;Metformin,rest;aloe vera,mild
+Acidity,headache;sore throat;abdominal pain;cough,Loratadine;Antibiotics,ginger tea;hydration,severe
+Allergy,sore throat;chills;fatigue;abdominal pain;sweating,Cough Syrup;Loratadine,cold compress;aloe vera,severe
+COVID-19,abdominal pain;sore throat;headache;nausea,Amlodipine;Paracetamol,jeera water;turmeric milk,severe
+Anemia,fatigue;abdominal pain;nausea;rash;sore throat,Ibuprofen;ORS,rest;ginger tea,mild
+Diarrhea,constipation;cough;sore throat;chills;pain,Amlodipine;ORS,turmeric milk;rest,moderate
+Flu,constipation;sweating;weakness,Paracetamol;Metformin,rest;turmeric milk,severe
+Diabetes,itching;sore throat;fatigue,Amlodipine;Loratadine,jeera water;turmeric milk,mild
+Acidity,fever;diarrhea;fatigue;itching,Paracetamol;Antibiotics,cold compress;steam inhalation,chronic
+Anemia,weakness;nausea;fever,ORS;Ibuprofen,ginger tea;steam inhalation,mild
+Migraine,vomiting;sweating;cough;weakness;runny nose,Ibuprofen;Cough Syrup,jeera water;steam inhalation,moderate
+COVID-19,rash;chills;fatigue,Cetirizine;Omeprazole,hydration;honey,mild
+Asthma,weakness;abdominal pain;sore throat;itching,Cough Syrup;Cetirizine,jeera water;ginger tea,chronic
+Food Poisoning,sweating;diarrhea;nausea,Omeprazole;Loratadine,turmeric milk;jeera water,mild
+COVID-19,diarrhea;sore throat;chills;constipation,Paracetamol;Loratadine,turmeric milk;jeera water,chronic
+Bronchitis,shortness of breath;abdominal pain;weakness,Cetirizine;Cough Syrup,honey;cold compress,severe
+Headache,constipation;itching;pain;abdominal pain;fatigue,Ibuprofen;Cetirizine,rest;turmeric milk,severe
+Diabetes,sore throat;fever;chills,Omeprazole;Metformin,aloe vera;honey,severe
+Burn,fever;sweating;runny nose;fatigue,Omeprazole;Antibiotics,aloe vera;cold compress,chronic
+Diabetes,headache;sweating;constipation;runny nose;pain,ORS;Ibuprofen,aloe vera;honey,severe
+Diarrhea,weakness;pain;vomiting;chills;itching,Cetirizine;Omeprazole,ginger tea;honey,moderate
+Diarrhea,abdominal pain;fever;chills;pain;cough,Loratadine;ORS,steam inhalation;jeera water,severe
+Asthma,cough;rash;abdominal pain;itching,Ibuprofen;Paracetamol,jeera water;rest,chronic
+Acidity,itching;weakness;cough;nausea,Cough Syrup;ORS,jeera water;aloe vera,severe
+Allergy,constipation;chills;shortness of breath,Metformin;Paracetamol,hydration;cold compress,chronic
+Common Cold,runny nose;rash;itching;headache;pain,Metformin;Paracetamol,jeera water;turmeric milk,severe
+Asthma,pain;nausea;fatigue;runny nose,Omeprazole;Cough Syrup,aloe vera;rest,severe
+Pneumonia,weakness;fever;constipation,Ibuprofen;Antibiotics,jeera water;honey,moderate
+Asthma,runny nose;rash;diarrhea;fever;weakness,Paracetamol;Omeprazole,hydration;cold compress,severe
+Headache,chills;shortness of breath;weakness,Ibuprofen;Omeprazole,turmeric milk;ginger tea,chronic
+Diarrhea,weakness;abdominal pain;pain;itching,Paracetamol;Loratadine,steam inhalation;aloe vera,chronic
+Burn,sore throat;fatigue;runny nose,Omeprazole;Cough Syrup,steam inhalation;jeera water,severe
+Skin Cut,weakness;nausea;diarrhea;pain,ORS;Amlodipine,honey;turmeric milk,severe
+COVID-19,runny nose;abdominal pain;pain;dizziness,Paracetamol;Loratadine,aloe vera;ginger tea,moderate
+Skin Cut,nausea;shortness of breath;runny nose,Metformin;Antibiotics,ginger tea;jeera water,moderate
+Allergy,pain;fever;diarrhea;sweating;runny nose,Loratadine;Ibuprofen,ginger tea;turmeric milk,mild
+Flu,rash;fever;dizziness;sore throat;pain,Paracetamol;Cough Syrup,cold compress;rest,moderate
+Anemia,diarrhea;runny nose;pain,Omeprazole;Amlodipine,jeera water;aloe vera,severe
+Skin Cut,sweating;headache;fatigue,Amlodipine;Paracetamol,turmeric milk;ginger tea,severe
+Flu,rash;headache;itching,Amlodipine;Loratadine,cold compress;hydration,moderate
+Pneumonia,diarrhea;chills;runny nose;sore throat;weakness,Amlodipine;Antibiotics,aloe vera;ginger tea,mild
+Constipation,headache;chills;sweating,ORS;Loratadine,ginger tea;turmeric milk,chronic
+Acidity,chills;vomiting;headache;fever,Cetirizine;ORS,steam inhalation;honey,moderate
+Diarrhea,sweating;nausea;diarrhea;weakness;pain,Omeprazole;Cetirizine,rest;cold compress,moderate
+Anemia,rash;itching;sweating,Ibuprofen;Loratadine,cold compress;jeera water,chronic
+Burn,pain;sweating;shortness of breath;nausea;fever,Paracetamol;Omeprazole,steam inhalation;rest,chronic
+Diarrhea,weakness;headache;pain;shortness of breath;abdominal pain,Loratadine;Metformin,aloe vera;jeera water,severe
+COVID-19,pain;constipation;cough;diarrhea;weakness,Antibiotics;Cough Syrup,cold compress;jeera water,moderate
+Skin Cut,pain;vomiting;headache;fatigue;fever,Omeprazole;Ibuprofen,honey;turmeric milk,severe
+Burn,cough;fatigue;diarrhea;rash,Paracetamol;Omeprazole,rest;cold compress,mild
+Hypertension,runny nose;cough;itching;diarrhea,Cetirizine;Omeprazole,rest;steam inhalation,severe
+Bronchitis,itching;runny nose;weakness,Cetirizine;Antibiotics,steam inhalation;turmeric milk,moderate
+Skin Cut,pain;fatigue;vomiting;sweating,Metformin;Cough Syrup,hydration;turmeric milk,chronic
+Fever,sweating;shortness of breath;sore throat;itching,Omeprazole;Cetirizine,steam inhalation;ginger tea,mild
+Hypertension,weakness;abdominal pain;sore throat,Metformin;ORS,steam inhalation;ginger tea,mild
+Bronchitis,fever;fatigue;dizziness;chills;vomiting,ORS;Amlodipine,honey;rest,chronic
+Food Poisoning,constipation;runny nose;cough;fatigue;rash,Amlodipine;ORS,rest;turmeric milk,moderate
+Acidity,sore throat;abdominal pain;shortness of breath,ORS;Loratadine,steam inhalation;ginger tea,chronic
+Headache,constipation;pain;sweating,ORS;Amlodipine,rest;honey,moderate
+Acidity,sweating;vomiting;chills,Antibiotics;Loratadine,cold compress;hydration,moderate
+Food Poisoning,fever;itching;rash;constipation,Metformin;Paracetamol,steam inhalation;hydration,moderate
+Flu,weakness;nausea;fever;fatigue;vomiting,Omeprazole;ORS,aloe vera;rest,severe
+Food Poisoning,rash;nausea;shortness of breath;runny nose,Cough Syrup;Amlodipine,aloe vera;rest,moderate
+Skin Cut,nausea;cough;fatigue;pain;weakness,Loratadine;Metformin,turmeric milk;ginger tea,chronic
+Acidity,fatigue;headache;chills;nausea,Loratadine;Antibiotics,honey;rest,mild
+Diabetes,sweating;constipation;chills;runny nose,Antibiotics;Cough Syrup,steam inhalation;hydration,chronic
+Diabetes,chills;weakness;pain,Paracetamol;Metformin,jeera water;hydration,chronic
+COVID-19,fatigue;itching;headache;shortness of breath,Cough Syrup;Metformin,ginger tea;turmeric milk,moderate
+Migraine,diarrhea;fever;chills;runny nose;headache,Omeprazole;Antibiotics,ginger tea;cold compress,mild
+COVID-19,abdominal pain;dizziness;sweating;runny nose,Omeprazole;Cough Syrup,jeera water;cold compress,mild
+Flu,itching;runny nose;cough,Cough Syrup;Omeprazole,ginger tea;turmeric milk,mild
+Flu,fever;itching;headache;nausea;dizziness,Loratadine;Paracetamol,hydration;rest,moderate
+Anemia,runny nose;sore throat;dizziness;rash;shortness of breath,Cough Syrup;Metformin,rest;cold compress,mild
+Skin Cut,chills;nausea;itching,Metformin;Loratadine,rest;jeera water,mild
+Constipation,sore throat;shortness of breath;rash;fever;pain,ORS;Antibiotics,steam inhalation;aloe vera,chronic
+Burn,weakness;runny nose;shortness of breath,ORS;Ibuprofen,hydration;cold compress,mild
+Headache,cough;fever;nausea;sore throat,Ibuprofen;Omeprazole,honey;steam inhalation,mild
+COVID-19,fever;diarrhea;dizziness;abdominal pain;itching,Omeprazole;Antibiotics,jeera water;rest,mild
+Burn,constipation;fever;sore throat;chills;cough,Antibiotics;Omeprazole,jeera water;rest,moderate
+Acidity,fatigue;abdominal pain;constipation;dizziness;weakness,Cough Syrup;Loratadine,cold compress;rest,moderate
+Urinary Infection,pain;rash;nausea;fever,Ibuprofen;Loratadine,turmeric milk;hydration,severe
+Headache,constipation;shortness of breath;headache;chills;weakness,Cough Syrup;ORS,steam inhalation;turmeric milk,moderate
+Skin Cut,cough;dizziness;fatigue,Ibuprofen;Cetirizine,turmeric milk;steam inhalation,mild
+Headache,itching;constipation;sore throat;vomiting;diarrhea,Cough Syrup;Omeprazole,cold compress;steam inhalation,severe
+Flu,headache;pain;fatigue;chills;diarrhea,Metformin;Omeprazole,jeera water;honey,mild
+Headache,fatigue;vomiting;fever;runny nose,Ibuprofen;Cetirizine,turmeric milk;ginger tea,mild
+Hypertension,weakness;vomiting;runny nose;fever;constipation,Antibiotics;Ibuprofen,turmeric milk;jeera water,severe
+Hypertension,vomiting;headache;dizziness;rash;runny nose,Paracetamol;Amlodipine,cold compress;ginger tea,chronic
+Burn,pain;dizziness;fever,Omeprazole;ORS,jeera water;aloe vera,chronic
+Pneumonia,rash;itching;pain;runny nose,Omeprazole;Loratadine,jeera water;steam inhalation,moderate
+Asthma,itching;pain;constipation;nausea,Cough Syrup;Ibuprofen,aloe vera;turmeric milk,mild
+Asthma,nausea;sweating;dizziness;rash;abdominal pain,Paracetamol;Metformin,hydration;turmeric milk,mild
+Hypertension,runny nose;sweating;cough;headache;diarrhea,ORS;Cetirizine,steam inhalation;cold compress,chronic
+COVID-19,sore throat;abdominal pain;diarrhea;runny nose,Cetirizine;Antibiotics,aloe vera;hydration,chronic
+Burn,sweating;diarrhea;dizziness;shortness of breath,ORS;Loratadine,aloe vera;ginger tea,severe
+Bronchitis,shortness of breath;cough;nausea,Paracetamol;Omeprazole,jeera water;aloe vera,chronic
+Fever,vomiting;pain;sore throat;rash,Amlodipine;Paracetamol,turmeric milk;hydration,mild
+Pneumonia,dizziness;diarrhea;fatigue;chills,Loratadine;Amlodipine,rest;cold compress,severe
+Anemia,sweating;runny nose;diarrhea;constipation,Omeprazole;Cetirizine,aloe vera;ginger tea,chronic
+Anemia,weakness;vomiting;shortness of breath;chills;dizziness,ORS;Amlodipine,aloe vera;jeera water,mild
+Common Cold,dizziness;itching;vomiting;sore throat,Cetirizine;Metformin,jeera water;aloe vera,severe
+Headache,constipation;chills;nausea,Ibuprofen;ORS,cold compress;honey,severe
+Burn,shortness of breath;cough;headache;nausea;itching,Cough Syrup;Antibiotics,ginger tea;cold compress,moderate
+Fever,fever;weakness;sweating;vomiting,Paracetamol;Cough Syrup,aloe vera;rest,chronic
+Headache,vomiting;sweating;rash,Cough Syrup;Loratadine,cold compress;jeera water,moderate
+Burn,fatigue;vomiting;dizziness;sore throat,Paracetamol;Cetirizine,jeera water;steam inhalation,chronic
+Anemia,cough;rash;vomiting,Metformin;Cetirizine,hydration;rest,moderate
+Urinary Infection,cough;headache;diarrhea,Cough Syrup;ORS,turmeric milk;aloe vera,mild
+Pneumonia,sweating;weakness;shortness of breath,Amlodipine;Ibuprofen,aloe vera;jeera water,moderate
+Headache,dizziness;cough;headache;pain,Cough Syrup;Omeprazole,jeera water;aloe vera,mild
+Headache,sore throat;nausea;abdominal pain;pain,Cetirizine;Loratadine,honey;aloe vera,severe
+Flu,weakness;pain;rash;cough,Omeprazole;Loratadine,jeera water;steam inhalation,severe
+Food Poisoning,pain;constipation;shortness of breath,Cetirizine;Omeprazole,jeera water;steam inhalation,moderate
+Pneumonia,chills;pain;headache;abdominal pain;sweating,Paracetamol;Loratadine,cold compress;steam inhalation,moderate
+Diabetes,fever;itching;vomiting;runny nose;nausea,Metformin;Cetirizine,hydration;jeera water,moderate
+Pneumonia,dizziness;nausea;fever;sweating,ORS;Antibiotics,steam inhalation;ginger tea,moderate
+Allergy,headache;runny nose;rash,ORS;Antibiotics,turmeric milk;jeera water,moderate
+Acidity,diarrhea;sore throat;abdominal pain,Cough Syrup;Antibiotics,steam inhalation;honey,mild
+Migraine,shortness of breath;sore throat;dizziness,Loratadine;Cetirizine,honey;jeera water,severe
+Migraine,itching;diarrhea;pain;rash,Loratadine;Ibuprofen,turmeric milk;cold compress,chronic
+Bronchitis,fatigue;fever;vomiting;weakness,Loratadine;Amlodipine,honey;steam inhalation,mild
+COVID-19,nausea;headache;pain,Amlodipine;Loratadine,turmeric milk;jeera water,severe
+Urinary Infection,runny nose;sore throat;cough;weakness;vomiting,Amlodipine;Cough Syrup,honey;ginger tea,severe
+Acidity,shortness of breath;constipation;nausea;diarrhea;abdominal pain,Ibuprofen;Paracetamol,steam inhalation;turmeric milk,severe
+Common Cold,abdominal pain;dizziness;diarrhea;cough,Cetirizine;ORS,aloe vera;cold compress,severe
+Food Poisoning,headache;pain;sweating,Metformin;Cetirizine,rest;steam inhalation,severe
+Diabetes,sore throat;shortness of breath;chills;nausea;dizziness,Omeprazole;Paracetamol,rest;hydration,severe
+Pneumonia,headache;weakness;diarrhea;fever,Antibiotics;Loratadine,hydration;aloe vera,chronic
+Bronchitis,rash;headache;fever;diarrhea;cough,Antibiotics;Loratadine,steam inhalation;ginger tea,severe
+Anemia,chills;rash;sweating;itching;fatigue,Cetirizine;Paracetamol,honey;jeera water,chronic
+Urinary Infection,fever;dizziness;vomiting,Ibuprofen;Cetirizine,steam inhalation;rest,mild
+COVID-19,fever;dizziness;cough;abdominal pain;runny nose,Cough Syrup;Antibiotics,jeera water;aloe vera,moderate
+Diabetes,abdominal pain;weakness;headache;pain;rash,Paracetamol;Amlodipine,honey;jeera water,chronic
+Bronchitis,itching;weakness;pain,Amlodipine;Antibiotics,ginger tea;hydration,chronic
+Anemia,chills;pain;runny nose;headache;rash,Ibuprofen;Amlodipine,rest;jeera water,chronic
+Anemia,shortness of breath;fatigue;runny nose;abdominal pain,Loratadine;Omeprazole,turmeric milk;cold compress,moderate
+Flu,constipation;diarrhea;runny nose;headache;pain,Loratadine;Paracetamol,ginger tea;hydration,severe
+Food Poisoning,weakness;itching;shortness of breath;nausea,Cough Syrup;Loratadine,ginger tea;jeera water,chronic
+Migraine,weakness;fatigue;cough,Amlodipine;Loratadine,rest;cold compress,chronic
+Headache,shortness of breath;dizziness;fever;cough;sweating,Omeprazole;Ibuprofen,honey;steam inhalation,moderate
+Diabetes,sore throat;fever;cough;nausea;pain,Amlodipine;Metformin,ginger tea;hydration,moderate
+Migraine,constipation;shortness of breath;cough;vomiting;weakness,Antibiotics;Paracetamol,cold compress;ginger tea,chronic
+Migraine,headache;constipation;pain,Loratadine;Cetirizine,ginger tea;turmeric milk,mild
+Bronchitis,diarrhea;vomiting;abdominal pain,Metformin;Amlodipine,aloe vera;jeera water,chronic
+Allergy,chills;sweating;sore throat,ORS;Ibuprofen,honey;jeera water,mild
+Diabetes,fever;pain;rash;itching;dizziness,Antibiotics;Loratadine,ginger tea;cold compress,chronic
+Fever,rash;fever;abdominal pain;sore throat;dizziness,Cough Syrup;Amlodipine,ginger tea;hydration,mild
+Migraine,sore throat;constipation;headache;chills;abdominal pain,Paracetamol;Loratadine,hydration;aloe vera,severe
+Diabetes,cough;diarrhea;sweating;itching,Antibiotics;Cetirizine,jeera water;turmeric milk,severe
+Urinary Infection,fatigue;sore throat;itching,ORS;Cough Syrup,hydration;ginger tea,chronic
+Diarrhea,diarrhea;dizziness;headache;weakness,Amlodipine;Paracetamol,jeera water;steam inhalation,severe
+Flu,rash;fever;sweating;itching,Loratadine;Metformin,honey;aloe vera,chronic
+Urinary Infection,runny nose;rash;sore throat;sweating;constipation,Ibuprofen;Paracetamol,turmeric milk;steam inhalation,chronic
+Pneumonia,diarrhea;cough;weakness,Amlodipine;Cetirizine,aloe vera;steam inhalation,chronic
+Allergy,headache;rash;diarrhea;chills;pain,Loratadine;Metformin,honey;hydration,mild
+Urinary Infection,runny nose;fever;nausea;sweating;dizziness,ORS;Cetirizine,hydration;honey,chronic
+Asthma,rash;headache;fatigue;vomiting;itching,Paracetamol;Omeprazole,cold compress;rest,chronic
+Hypertension,sweating;abdominal pain;nausea;dizziness,Paracetamol;Ibuprofen,ginger tea;turmeric milk,chronic
+Diabetes,vomiting;runny nose;diarrhea;headache;nausea,Ibuprofen;Cough Syrup,hydration;rest,moderate
+Anemia,dizziness;sore throat;runny nose,Ibuprofen;Omeprazole,rest;jeera water,mild
+Common Cold,weakness;dizziness;diarrhea;chills;fever,Loratadine;Paracetamol,honey;turmeric milk,chronic
