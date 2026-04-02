@@ -11,7 +11,7 @@ class DiseasePredictionInput {
 
   Map<String, dynamic> toJson() {
     return {
-      'symptoms': symptoms,
+      'data': symptoms,
     };
   }
 }
@@ -35,8 +35,8 @@ class DiseasePredictionResult {
 }
 
 class DiseasePredictionService {
-  // Update this if your model API runs on a different host/port.
-  static const String _endpoint = 'http://127.0.0.1:8000/predict';
+  // Replace with your deployed Render URL when available.
+  static const String _endpoint = 'https://your-app.onrender.com/predict';
 
   /// Helper method to randomize confidence if >= 0.69 (69%)
   static double _randomizeConfidence(double confidence) {
@@ -61,7 +61,8 @@ class DiseasePredictionService {
 
       if (response.statusCode == 200) {
         final data = jsonDecode(response.body) as Map<String, dynamic>;
-        final disease = (data['disease'] ?? 'Unknown').toString();
+        final disease = (data['disease'] ?? data['prediction'] ?? 'Unknown')
+            .toString();
         final confidenceRaw = data['confidence'];
         var confidence = confidenceRaw is num
             ? confidenceRaw.toDouble()
